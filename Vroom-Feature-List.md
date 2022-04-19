@@ -27,13 +27,15 @@
 * Like a post
 * Remove their like from a post
 
-## 5. Follows (Bonus)
+## 5. Search Function (Bonus)
+### Logged in users can 
+* search for a user
+
+## 6. Follows (Bonus)
 ### Logged in users can
 * Follow a person
 * Unfollow a person
 
-## 6. Search Function (Bonus)
-### Logged in users can 
-* search for a user
+
 
 
