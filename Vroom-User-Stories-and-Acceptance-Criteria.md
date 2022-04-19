@@ -29,7 +29,7 @@
     * I would like to be able to post a comment on a post.
     * I would like to be able to update my comment with a click of a button.
     * I would like to be able to view all the comments on a post by clicking on an image in the gallery.
-    * I would like to be able to delete any post that I have created.
+    * I would like to be able to delete any comment that I have made.
 
 ## Likes
 * As a registered and authorized user, I want to be able to like a post.
